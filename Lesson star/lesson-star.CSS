@@ -1,0 +1,301 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* NAVBAR */
+
+
+.navbar{
+    background:#ff9800;
+    margin:20px auto;
+    width:90%;/* aqui se le puede cambiar el tamaño de ancho del navbar*/
+    border-radius:40px;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:relative;
+}
+
+.nav-links{
+    display:flex;
+    gap:70px;
+    color: white;
+    margin-left: 300px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    display:flex;
+    gap:50px;
+    color:white; 
+    font-weight:800;
+    transition:0.3s;
+    font-size:20px;
+    
+}
+
+.nav-links a:hover{
+    color:#4051b5;
+}
+
+.menu-btn{
+    background:#4051b5;
+    width:40px;
+    height:40px;
+    border-radius:70%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    cursor:pointer;
+}
+
+.menu-btn span{
+    display:block;
+    width:20px;   /* largo de la línea */
+    height:3px;   /* grosor */
+    background:white;
+    border-radius:2px;
+}
+
+/* LOGO de KOKO'S */
+.logo{
+    position: absolute;/* esta parte ,ayuda a agrandar el logo sin afectar el tamaño del navbar */ 
+    top: -17px; /* lo sube */
+    left: 20px; /* ajusta a izquierda o derecha   */
+}
+.logo img{
+    width:200px;
+}
+
+/* BOTÓN REDONDO */
+.menu-btn{
+    width:45px;
+    height:45px;
+    background:#3f51b5;
+    border-radius:50%;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    cursor:pointer;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    align-items:center;
+    padding:50px;
+
+    position: relative; /* ❌ NO es visible */
+    overflow: hidden;
+}
+
+.hero img{
+    width:670px;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:70px;
+    color:#3f51b5;
+}
+
+.hero-text p{
+    color:gray;
+    font-size:30px;
+    margin-top:30px;
+    font-weight:700;
+}
+
+/* TRIANGUlOS DE FONDO Y DECORACIÓN*/
+.hero-bg{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+     z-index: -1; /*  esto los manda atrás los triangulos de TODO */
+}
+
+/* SHAPES */
+.shape{
+    position:absolute;
+}
+
+/* TRIÁNGULO NARANJA (izquierda) */
+.shape-orange{
+    width:90px;
+    top:100px;
+    left:-50px;
+    transform: scale(1.8) rotate(-0deg);
+    
+}
+
+/* TRIÁNGULO AZUL (derecha) */
+.shape-blue{
+    width:580px;
+    
+    right:-250px;
+    transform: scale(1.6) rotate(0deg);
+}
+/* CIRCULO NARANJA (derecha) */
+.shape-circle{
+    width:580px;
+    bottom:-0px;
+    right:-250px;
+    transform: scale(1) rotate(0deg);
+    
+}
+/* CIRCULO NARANJA CON RAYAS (derecha) */
+.shape-line{
+    position:absolute;
+    width:380px;
+    top:-100px;   /* sube el círculo */
+    right:-150px;
+    transform: scale(1) rotate(0deg);
+    
+    
+}
+
+
+/* LESSONS*/
+.lessons{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap:30px;
+    width:85%;
+    margin:50px auto;
+}
+
+.card{
+    background:#4a90c2;
+    padding:30px;
+    border-radius:20px;
+    color:white;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h2{
+    font-size:28px;
+}
+
+.card span{
+    color:#2d2df5;
+}
+
+.line{
+    width:120px;
+    height:3px;
+    background:orange;
+    margin:10px 0;
+}
+
+.card p{
+    margin-top:40px;
+    font-weight:500;
+}
+
+/* FOOTER */
+.footer{
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    padding:70px 50px 30px;
+    border-top-left-radius:60px;
+    border-top-right-radius:60px;
+    color:white;
+}
+
+.footer-columns{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:50px;
+}
+
+.footer h4{
+    margin-bottom:20px;
+    font-size:20px;
+    font-weight:700;
+}
+
+/* LISTAS */
+.footer ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer ul li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:10px 0;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* ICONOS */
+.footer ul li i{
+    color:#3f51b5;
+    font-size:16px;
+}
+
+/* HOVER PRO */
+.footer ul li:hover{
+    transform:translateX(8px);
+    color:#3f51b5;
+}
+
+/* REDES SOCIALES */
+.social-icons{
+    display:flex;
+    gap:15px;
+    margin-top:10px;
+}
+
+.social-icons i{
+    width:40px;
+    height:40px;
+    background:white;
+    color:#ff5722;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* HOVER ICONOS */
+.social-icons i:hover{
+    background:#3f51b5;
+    color:white;
+    transform:scale(1.1);
+}
+
+/* LINEA DIVISORA */
+.footer-bottom{
+    text-align:center;
+    margin-top:50px;
+    font-size:14px;
+    border-top:1px solid rgba(255,255,255,0.3);
+    padding-top:20px;
+}

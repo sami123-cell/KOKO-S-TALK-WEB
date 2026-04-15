@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* NAVBAR */
+
+
+.navbar{
+    background:#ff9800;
+    margin:20px auto;
+    width:90%;/* aqui se le puede cambiar el tamaño de ancho del navbar*/
+    border-radius:40px;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:relative;
+}
+
+.nav-links{
+    display:flex;
+    gap:70px;
+    color: white;
+    margin-left: 300px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    display:flex;
+    gap:50px;
+    color:white; 
+    font-weight:800;
+    transition:0.3s;
+    font-size:20px;
+    
+}
+
+.nav-links a:hover{
+    color:#4051b5;
+}
+
+.menu-btn{
+    background:#4051b5;
+    width:40px;
+    height:40px;
+    border-radius:70%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    cursor:pointer;
+}
+
+.menu-btn span{
+    display:block;
+    width:20px;   /* largo de la línea */
+    height:3px;   /* grosor */
+    background:white;
+    border-radius:2px;
+}
+
+/* LOGO de KOKO'S */
+.logo{
+    position: absolute;/* esta parte ,ayuda a agrandar el logo sin afectar el tamaño del navbar */ 
+    top: -17px; /* lo sube */
+    left: 20px; /* ajusta a izquierda o derecha   */
+}
+.logo img{
+    width:200px;
+}
+
+/* BOTÓN REDONDO */
+.menu-btn{
+    width:45px;
+    height:45px;
+    background:#3f51b5;
+    border-radius:50%;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    cursor:pointer;
+}
+
+/* HERO ENTERY */
+.hero-content{
+    display:flex;
+    align-items:center;
+    padding:50px;
+
+    position: relative; /* ❌ NO es visible */
+    overflow: hidden;
+}
+
+.hero img{ 
+    width:670px;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:70px;
+    color:#3f51b5;
+}
+
+.hero-text p{
+    color:gray;
+    font-size:30px;
+    margin-top:30px;
+    font-weight:700;
+}
+
+/* DECORACIÓN DE FONDO*/
+.hero-bg{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+     z-index: -1; /*  esto los manda atrás los triangulos de TODO */
+}
+
+/* SHAPES */
+.shape{
+    position:absolute;
+}
+
+/* TRIÁNGULO NARANJA (derecha , detras de img de koko´s ) */
+.shape-triangle_orange{
+    width:90px;
+    top:100px;
+    left:-10px;
+    transform: scale(1) rotate(-0deg);
+    
+}
+
+/* GLOBO DE TEXTO AZUL (derecha a la par de koko´s) */
+.shape-glove1{
+    width:580px;
+    top:10px;
+    right:250px;
+    transform: scale(1) rotate(0deg);
+}
+/* GLOBO DE TEXTO NARANJA(derecha debajo del Globo 1 de texto) */
+.shape-glove2{
+    width:580px;
+    bottom:-0px;
+    right:250px;
+    transform: scale(1) rotate(0deg);
+    
+}
+/* KOKOS IMAGEN (derecha principal) */
+.shape-koko{
+    position:absolute;
+    width:380px;
+    top:100px;   /* sube a koko */
+    right:150px;
+    transform: scale(1.5) rotate(0deg);
+    
+}
